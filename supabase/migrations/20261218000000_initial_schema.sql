@@ -35,6 +35,7 @@ create table public.profiles (
 create or replace function public.generate_share_code()
 returns text
 language plpgsql
+set search_path = public
 as $$
 declare
   alphabet constant text := 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -82,7 +83,7 @@ create trigger on_auth_user_created
   for each row execute function public.handle_new_user();
 
 create or replace function public.touch_updated_at()
-returns trigger language plpgsql as $$
+returns trigger language plpgsql set search_path = public as $$
 begin new.updated_at := now(); return new; end; $$;
 
 create trigger profiles_touch before update on public.profiles
@@ -90,7 +91,7 @@ create trigger profiles_touch before update on public.profiles
 
 -- O usuário não pode se promover a médico verificado nem trocar de papel.
 create or replace function public.protect_profile_fields()
-returns trigger language plpgsql as $$
+returns trigger language plpgsql set search_path = public as $$
 begin
   if auth.role() = 'authenticated' then
     new.role := old.role;
@@ -477,6 +478,12 @@ revoke execute on function public.log_document_view(uuid) from public, anon;
 revoke execute on function public.delete_my_account() from public, anon;
 revoke execute on function public.doctor_can_view(uuid, text) from public, anon;
 revoke execute on function public.doctor_has_active_grant(uuid) from public, anon;
+-- Funções de trigger não devem ser chamadas pela API.
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+revoke execute on function public.log_doctor_upload() from public, anon, authenticated;
+revoke execute on function public.generate_share_code() from public, anon, authenticated;
+revoke execute on function public.protect_profile_fields() from public, anon, authenticated;
+revoke execute on function public.touch_updated_at() from public, anon, authenticated;
 grant execute on function public.request_access(text) to authenticated;
 grant execute on function public.decide_access(uuid, text, text, int) to authenticated;
 grant execute on function public.log_document_view(uuid) to authenticated;

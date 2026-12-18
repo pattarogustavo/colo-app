@@ -36,7 +36,7 @@ arredondadas). Precisa da revisão do responsável técnico antes de publicar.
 ## Como rodar
 
 1. `npm install`
-2. Copie `.env.example` para `.env` e preencha URL e chave pública do Supabase.
+2. Copie `.env.example` para `.env` (já vem com a URL e a chave pública do projeto "MOM" no Supabase; a chave anon é pública por design, a segurança fica na RLS).
 3. No Supabase: rode `supabase/migrations/20261218000000_initial_schema.sql`
    (SQL Editor ou `supabase db push`). Ele cria tabelas, RLS, funções e o
    bucket privado `documents`.
