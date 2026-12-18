@@ -1,10 +1,10 @@
-# Colo: Gestação e Bebê
+# Cetrus: Gestação e Bebê
 
 App para gestantes e mães de recém-nascidos. Mesma base do Valura:
 Expo (SDK 53) + expo-router, Supabase (auth, banco e Storage), RevenueCat e
 i18n com português primeiro.
 
-> Nome provisório. Para renomear, troque `src/config/brand.ts` e os campos
+> Nome do app: Cetrus. O slug do Expo continua `colo` (ligado ao projeto no expo.dev). Para renomear, troque `src/config/brand.ts` e os campos
 > `name`, `slug`, `scheme`, `bundleIdentifier` e `package` em `app.json`.
 
 ## O que tem na versão 1

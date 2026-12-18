@@ -4,12 +4,12 @@
  * de permissão do app.json.
  */
 export const BRAND = {
-  name: 'Colo',
-  storeName: 'Colo: Gestação e Bebê',
-  storageKeyPrefix: 'colo',
-  supportEmail: 'contato@colo.app',
-  privacyUrl: 'https://colo.app/privacidade',
-  termsUrl: 'https://colo.app/termos',
+  name: 'Cetrus',
+  storeName: 'Cetrus: Gestação e Bebê',
+  storageKeyPrefix: 'cetrus',
+  supportEmail: 'contato@cetrus.app',
+  privacyUrl: 'https://cetrus.app/privacidade',
+  termsUrl: 'https://cetrus.app/termos',
 } as const;
 
 /** Quantos documentos cabem no cofre no plano grátis. */

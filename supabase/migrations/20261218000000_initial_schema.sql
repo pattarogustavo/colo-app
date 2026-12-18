@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════════════
--- Colo — esquema inicial
+-- Cetrus — esquema inicial
 -- Dados de saúde de mães e bebês (dados sensíveis pela LGPD).
 -- Regra geral: tudo pertence à mãe. Médicos só leem com um acesso aprovado
 -- por ela (escopo + validade) e podem enviar documentos ao cofre dela

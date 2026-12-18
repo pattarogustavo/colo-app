@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "Colo",
+    "name": "Cetrus",
     "slug": "colo",
     "owner": "pattaro.gustavo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "scheme": "colo",
+    "scheme": "cetrus",
     "userInterfaceStyle": "light",
     "splash": {
       "image": "./assets/splash.png",
@@ -19,8 +19,8 @@
       "usesAppleSignIn": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
-        "NSPhotoLibraryUsageDescription": "O Colo usa suas fotos para guardar exames e documentos do bebê.",
-        "NSCameraUsageDescription": "O Colo usa a câmera para fotografar exames e documentos."
+        "NSPhotoLibraryUsageDescription": "O Cetrus usa suas fotos para guardar exames e documentos do bebê.",
+        "NSCameraUsageDescription": "O Cetrus usa a câmera para fotografar exames e documentos."
       }
     },
     "android": {
@@ -37,8 +37,8 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "O Colo usa suas fotos para guardar exames e documentos do bebê.",
-          "cameraPermission": "O Colo usa a câmera para fotografar exames e documentos."
+          "photosPermission": "O Cetrus usa suas fotos para guardar exames e documentos do bebê.",
+          "cameraPermission": "O Cetrus usa a câmera para fotografar exames e documentos."
         }
       ],
       "expo-notifications"
