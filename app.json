@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Colo",
+    "slug": "colo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "colo",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF7F2"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.colo.gestacao",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSPhotoLibraryUsageDescription": "O Colo usa suas fotos para guardar exames e documentos do bebê.",
+        "NSCameraUsageDescription": "O Colo usa a câmera para fotografar exames e documentos."
+      }
+    },
+    "android": {
+      "package": "app.colo.gestacao",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFF7F2"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-apple-authentication",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O Colo usa suas fotos para guardar exames e documentos do bebê.",
+          "cameraPermission": "O Colo usa a câmera para fotografar exames e documentos."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "SET_WITH_eas_init"
+      }
+    }
+  }
+}

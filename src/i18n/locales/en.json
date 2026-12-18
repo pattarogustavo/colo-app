@@ -1,0 +1,120 @@
+{
+  "common": { "back": "Back", "cancel": "Cancel", "continue": "Continue", "delete": "Delete", "error": "Something went wrong", "invalidDate": "Invalid date. Use DD/MM/YYYY.", "save": "Save", "saveError": "Couldn't save. Please try again.", "seeAll": "See all" },
+  "tabs": { "home": "Home", "exams": "Exams", "vault": "Vault", "baby": "Baby", "doctors": "Doctors" },
+  "auth": {
+    "tagline": "From pregnancy to the first year, all in one place",
+    "email": "Email", "password": "Password", "passwordMin": "Password (at least 8 characters)",
+    "signIn": "Sign in", "forgot": "Forgot my password", "noAccount": "No account yet?", "createAccount": "Create account", "haveAccount": "I already have an account",
+    "registerSubtitle": "Start using {{app}} in under a minute.", "iAm": "I am", "roleMother": "Pregnant or a mother", "roleDoctor": "Health professional",
+    "fullName": "Full name", "crm": "CRM", "uf": "State",
+    "doctorVerificationNotice": "We'll check your CRM before giving you access to patients. You'll be notified once you're verified.",
+    "consentMother": "I authorize the use of my and my baby's health data for the app's features, under Brazil's LGPD. Only I decide who sees this data.",
+    "consentDoctor": "I agree to access patient data only with their permission, knowing that every access is logged.",
+    "privacyPolicy": "Privacy policy", "terms": "Terms of use",
+    "checkEmailTitle": "Confirm your email", "checkEmailText": "We sent a link to {{email}}. Open it to activate your account, then sign in.",
+    "backToLogin": "Back to sign in", "forgotTitle": "Reset password", "forgotText": "Enter your email and we'll send you a link to set a new password.",
+    "forgotSent": "Done! Check your email to set a new password.", "sendLink": "Send link",
+    "errors": { "fillAll": "Please fill in all fields.", "invalidCredentials": "Wrong email or password.", "emailTaken": "This email already has an account.", "weakPassword": "Password must have at least 8 characters.", "emailNotConfirmed": "Confirm your email before signing in.", "network": "No connection. Check your internet.", "unknown": "Something went wrong. Please try again.", "crmRequired": "Enter your CRM and state.", "consentRequired": "To continue, accept the data use terms." }
+  },
+  "onboarding": {
+    "consentTitle": "Your data, your rules", "consentSubtitle": "Before you start, see how {{app}} looks after your information.",
+    "consentItem1": "Your exams and documents are stored encrypted and only you can see them.",
+    "consentItem2": "A doctor only sees what you allow, for as long as you choose.",
+    "consentItem3": "You see who opened each document and can revoke access anytime.",
+    "consentItem4": "You can delete your account and all data at any time.",
+    "welcome": "Hi, {{name}}!", "chooseSubtitle": "Tell us which stage you're in.",
+    "imPregnant": "I'm pregnant", "imPregnantText": "Follow the weeks and each month's exams.",
+    "babyBorn": "My baby is born", "babyBornText": "Weight, length, vaccines and documents.",
+    "pregnantTitle": "Your pregnancy", "pregnantSubtitle": "We use this date to work out the weeks and each month's exams.", "babyTitle": "Your baby"
+  },
+  "pregnancy": {
+    "byLmp": "By last period", "byDue": "By due date", "lmp": "First day of last period", "due": "Due date", "estimatedDue": "Estimated due date: {{date}}",
+    "lmpOutOfRange": "This date looks outside a pregnancy period.", "dueOutOfRange": "This date looks outside a pregnancy period.",
+    "newTitle": "New pregnancy", "editTitle": "Pregnancy details", "babyArrived": "The baby is here!", "endTitle": "Is the baby born?",
+    "endText": "We'll close the pregnancy (exams and documents stay saved) and add the baby.", "endConfirm": "Yes, add baby"
+  },
+  "home": {
+    "hello": "Hi, {{name}}", "subtitle": "Here's what matters today",
+    "pendingRequests_one": "1 doctor asked to see your documents", "pendingRequests_other": "{{count}} doctors asked to see your documents",
+    "weeks": "{{weeks}} weeks and {{days}} days", "daysLeft_one": "1 day to go", "daysLeft_other": "{{count}} days to go", "dueReached": "Due date reached", "dueOn": "Due {{date}}",
+    "examsNow": "Exams for now", "noExamsNow": "No pending exams for this stage. 🎉", "yourBabies": "Your babies", "shortcuts": "Shortcuts",
+    "addDocument": "Save a document", "shareWithDoctor": "Share with a doctor", "alertSigns": "Warning signs", "newPregnancy": "Add pregnancy", "addBaby": "Add baby"
+  },
+  "exams": {
+    "title": "Exams", "subtitle": "Month {{month}} · {{weeks}} weeks",
+    "disclaimer": "Reference list. Your doctor may order other exams or change the timing. Always talk to them.",
+    "reminder": "Monthly reminder", "reminderText": "One notice a month to check your exams.", "now": "Due now", "badgeNow": "NOW", "badgeWeeks": "wk {{from}}–{{to}}",
+    "ongoing": "Throughout pregnancy", "attachResult": "Save an exam result", "noPregnancy": "No pregnancy added", "noPregnancyText": "Add your pregnancy to see the recommended exams for each month."
+  },
+  "vault": {
+    "title": "Vault", "subtitle": "Exams and documents, safely stored", "all": "All", "pregnancy": "Pregnancy",
+    "empty": "Nothing saved yet", "emptyText": "Snap or upload exams, prescriptions, birth certificate and vaccination card.",
+    "fromDoctor": "DOCTOR", "deleteTitle": "Delete document?", "deleteText": "\"{{title}}\" will be deleted forever.", "openError": "Couldn't open the file.",
+    "freeUsage": "{{used}} of {{limit}} documents on the free plan", "longPressHint": "Press and hold a document to delete it."
+  },
+  "categories": { "exam": "Exam", "ultrasound": "Ultrasound", "prescription": "Prescription", "report": "Report", "vaccination": "Vaccination", "birth_certificate": "Birth certificate", "id_document": "ID document", "health_plan": "Health plan", "other": "Other" },
+  "addDocument": {
+    "title": "Save document", "titleDoctor": "Send to patient", "doctorNotice": "The document goes straight to the patient's vault, and she sees it came from you.",
+    "camera": "Camera", "gallery": "Photos", "file": "File", "name": "Name", "namePlaceholder": "e.g. Blood count", "belongsTo": "Belongs to", "category": "Type",
+    "date": "Exam date (optional)", "notes": "Notes (optional)", "pickFile": "Pick a photo or a file.", "titleRequired": "Give the document a name.",
+    "tooBig": "The file is over 20 MB.", "uploadError": "Couldn't upload. Check your connection and try again.", "permissionDenied": "Allow access in your phone settings."
+  },
+  "baby": {
+    "title": "Baby", "noBaby": "No baby added", "noBabyText": "Add your baby to track weight, length, vaccines and screenings.", "addTitle": "Add baby",
+    "name": "Baby's name", "nameRequired": "Enter the baby's name.", "birthDate": "Date of birth", "sex": "Sex", "female": "Girl", "male": "Boy",
+    "sexWhy": "Used to pick the right WHO growth chart.",
+    "ageDays_one": "1 day", "ageDays_other": "{{count}} days", "ageMonths_one": "1 month", "ageMonths_other": "{{count}} months", "ageYears_one": "1 year", "ageYears_other": "{{count}} years",
+    "growth": "Growth", "addMeasurement": "New measurement", "weight": "Weight", "length": "Length", "measuredAt": "Measurement date",
+    "weightKg": "Weight (kg or grams)", "lengthCm": "Length (cm)", "headCm": "Head circumference (cm)", "invalidNumber": "Check the numbers you entered.",
+    "fillOne": "Fill in at least one measurement.", "deleteMeasurement": "Delete this measurement?",
+    "chartLegend": "Green band: WHO curve (3rd to 97th percentile). Middle line: median.",
+    "chartOnlyFirstYear": "The chart shows the first year. Later measurements stay in the list.",
+    "band": { "below": "Latest measurement below the expected range. Talk to your pediatrician.", "normal": "Latest measurement within the expected range.", "above": "Latest measurement above the expected range. Talk to your pediatrician." },
+    "disclaimer": "Charts help you follow along, but your pediatrician assesses growth.",
+    "screenings": "Newborn screenings", "vaccines": "First-year vaccines", "due": "DUE", "attachDocument": "Save a baby document"
+  },
+  "doctors": {
+    "title": "Doctors", "subtitle": "Recommended professionals", "myDoctors": "Access", "search": "Search", "searchPlaceholder": "Name, city or insurance",
+    "empty": "No professionals found", "emptyText": "Our list is growing. Check back soon.", "sponsored": "SPONSORED", "insurances": "Insurance", "call": "Call"
+  },
+  "specialties": { "obstetrics": "Obstetrics", "pediatrics": "Pediatrics", "lactation": "Breastfeeding", "nutrition": "Nutrition", "physiotherapy": "Physiotherapy", "psychology": "Psychology", "other": "Other" },
+  "share": {
+    "title": "Share with doctors", "yourCode": "YOUR CODE", "codeHelp": "Give this code to your doctor. They request access in the app and you approve here.",
+    "sendCode": "Send code", "shareMessage": "My {{app}} code is {{code}}. Use it in the app to request access to my exams.",
+    "howItWorks": "While access is active, the doctor can also send results straight to your vault.",
+    "pending": "Access requests", "active": "Has access now", "noActive": "No doctor has access.", "doctor": "Doctor", "requestedOn": "Requested on {{date}}",
+    "whatCanSee": "What they can see", "forHowLong": "For how long", "approve": "Grant access", "deny": "Decline", "revoke": "Revoke access",
+    "revokeTitle": "Revoke access?", "revokeText": "{{name}} will stop seeing your documents now.", "until": "until {{date}}", "noExpiry": "no expiry", "seeLog": "Who accessed my data",
+    "scope": { "all": "Everything", "pregnancy": "Pregnancy only", "baby": "Baby only" },
+    "duration": { "1": "1 day", "7": "7 days", "30": "30 days", "365": "1 year", "none": "No expiry" }
+  },
+  "log": {
+    "title": "Access log", "subtitle": "Every time a doctor requests access, opens or sends a document, it's logged here.", "empty": "No access yet",
+    "action": { "view_document": "opened", "upload_document": "sent", "view_list": "viewed the document list", "request_access": "requested access" }
+  },
+  "alerts": {
+    "title": "Warning signs", "intro": "If you notice any of these signs, go to the emergency room or call your doctor now.", "call192": "Call SAMU (192)",
+    "pregnancy": "During pregnancy", "baby": "In the baby", "disclaimer": "This list is general guidance and does not replace a medical assessment."
+  },
+  "doctor": {
+    "title": "Patients", "pendingVerification": "Your CRM is being verified. Once confirmed, you can request access to patients.",
+    "addPatient": "Add patient", "addPatientHelp": "Ask the patient for the code shown in her app.", "code": "Patient code", "requestAccess": "Request access",
+    "requestSent": "Request sent. The patient needs to approve it in the app.", "patients": "With access", "noPatients": "No patient has granted access yet",
+    "patient": "Patient", "waiting": "Waiting for approval", "waitingItem": "Request sent on {{date}}", "sendDocument": "Send exam or document",
+    "documents": "Shared documents", "lastMeasurement": "Latest measurement ({{date}})", "loggedNotice": "Each document you open is logged for the patient.",
+    "errors": { "codeNotFound": "Code not found. Check with the patient.", "notVerified": "Your CRM is still being verified.", "onlyDoctors": "Only professional accounts can request access." }
+  },
+  "settings": {
+    "title": "Settings", "profile": "Profile", "verified": "verified", "notVerified": "being verified", "language": "Language",
+    "languages": { "pt": "Português", "en": "English" }, "plan": "Plan", "premiumActive": "Premium active", "getPremium": "See Premium",
+    "privacy": "Privacy", "contact": "Contact us", "signOut": "Sign out", "deleteAccount": "Delete my account", "deleteTitle": "Delete account?",
+    "deleteText": "All your data, exams and documents will be deleted forever. This can't be undone.", "deleteConfirm": "Delete everything"
+  },
+  "premium": {
+    "title": "Premium", "f1": "Unlimited vault for exams and documents", "f2": "The free plan stores up to {{limit}} documents", "f3": "Several babies and pregnancies in one profile",
+    "f4": "Helps keep the app ad-free", "subscribe": "Subscribe", "restore": "Restore purchase", "noPlans": "Plans aren't available yet.",
+    "legal": "Subscription renews automatically unless cancelled at least 24 hours before the end of the period. Manage it in your store account settings.",
+    "errors": { "notConfigured": "Purchases aren't available in this version yet.", "noPlans": "No plans available right now.", "cancelled": "Purchase cancelled.", "failed": "Couldn't complete the purchase.", "nothingToRestore": "We couldn't find a previous subscription." }
+  },
+  "reminders": { "title": "This month's exams", "body": "Check the recommended exams for this stage of your pregnancy." }
+}
