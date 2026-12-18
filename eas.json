@@ -9,7 +9,8 @@
       "distribution": "internal",
       "env": {
         "EXPO_PUBLIC_SUPABASE_URL": "https://hvkyitoldnwpcqcsgqfw.supabase.co",
-        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2a3lpdG9sZG53cGNxY3NncWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTA5ODgsImV4cCI6MjExMzE4Njk4OH0.S6f2OoWWc1D3TrMPhhvqxZ_n-xwP3jzQ8M1mGRxTbJ0"
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2a3lpdG9sZG53cGNxY3NncWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTA5ODgsImV4cCI6MjExMzE4Njk4OH0.S6f2OoWWc1D3TrMPhhvqxZ_n-xwP3jzQ8M1mGRxTbJ0",
+        "EXPO_PUBLIC_REVENUECAT_IOS_KEY": "appl_SvcpMqcLnhbaFIbtPopQfQjlqVj"
       }
     },
     "preview": {
@@ -20,7 +21,8 @@
       "autoIncrement": true,
       "env": {
         "EXPO_PUBLIC_SUPABASE_URL": "https://hvkyitoldnwpcqcsgqfw.supabase.co",
-        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2a3lpdG9sZG53cGNxY3NncWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTA5ODgsImV4cCI6MjExMzE4Njk4OH0.S6f2OoWWc1D3TrMPhhvqxZ_n-xwP3jzQ8M1mGRxTbJ0"
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2a3lpdG9sZG53cGNxY3NncWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTA5ODgsImV4cCI6MjExMzE4Njk4OH0.S6f2OoWWc1D3TrMPhhvqxZ_n-xwP3jzQ8M1mGRxTbJ0",
+        "EXPO_PUBLIC_REVENUECAT_IOS_KEY": "appl_SvcpMqcLnhbaFIbtPopQfQjlqVj"
       }
     },
     "production": {
@@ -31,7 +33,8 @@
       "autoIncrement": true,
       "env": {
         "EXPO_PUBLIC_SUPABASE_URL": "https://hvkyitoldnwpcqcsgqfw.supabase.co",
-        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2a3lpdG9sZG53cGNxY3NncWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTA5ODgsImV4cCI6MjExMzE4Njk4OH0.S6f2OoWWc1D3TrMPhhvqxZ_n-xwP3jzQ8M1mGRxTbJ0"
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2a3lpdG9sZG53cGNxY3NncWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2MTA5ODgsImV4cCI6MjExMzE4Njk4OH0.S6f2OoWWc1D3TrMPhhvqxZ_n-xwP3jzQ8M1mGRxTbJ0",
+        "EXPO_PUBLIC_REVENUECAT_IOS_KEY": "appl_SvcpMqcLnhbaFIbtPopQfQjlqVj"
       }
     }
   },
