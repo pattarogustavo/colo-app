@@ -2,6 +2,7 @@
   "expo": {
     "name": "Colo",
     "slug": "colo",
+    "owner": "gustavo.pattaro",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
