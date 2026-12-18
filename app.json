@@ -2,7 +2,7 @@
   "expo": {
     "name": "Colo",
     "slug": "colo",
-    "owner": "gustavo.pattaro",
+    "owner": "pattaro.gustavo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -45,7 +45,7 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "SET_WITH_eas_init"
+        "projectId": "33d2eb46-0745-4d37-afca-784bc6de62b9"
       }
     }
   }
