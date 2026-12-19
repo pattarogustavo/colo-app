@@ -41,7 +41,8 @@
   "submit": {
     "production": {
       "ios": {
-        "ascAppId": "SET_AFTER_APP_STORE_CONNECT"
+        "ascAppId": "SET_AFTER_APP_STORE_CONNECT",
+        "appleTeamId": "26U32W33XG"
       }
     }
   }

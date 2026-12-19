@@ -41,7 +41,7 @@ arredondadas). Precisa da revisão do responsável técnico antes de publicar.
    (SQL Editor ou `supabase db push`). Ele cria tabelas, RLS, funções e o
    bucket privado `documents`.
 4. Auth do Supabase: ative Apple em Authentication → Providers (bundle id
-   `app.colo.gestacao`).
+   `com.gestation.app`).
 5. `npx expo start` (ou `eas build --profile development`).
 
 ## Assinatura (RevenueCat)
